@@ -1,0 +1,34 @@
+name: 普通 Issue
+description: 提问、建议或问题反馈等与本站相关的普通事项
+labels: []
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢反馈。本模板适用于提问、建议、问题反馈等普通事项；提交线索或信息申诉请改用对应专用模板。请勿填写个人姓名、联系方式、住址等敏感信息。
+  - type: textarea
+    attributes:
+      label: 问题描述
+      description: 请描述你遇到的问题、建议或想反馈的内容。
+      placeholder: 例如：事件页面的时光流在手机上显示错位……
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: 期望结果
+      description: 你希望的结果或改进建议；如无，可留空。
+      placeholder: 例如：希望在小屏幕上时间轴能完整显示……
+    validations:
+      required: false
+  - type: textarea
+    attributes:
+      label: 补充信息
+      description: 可公开核查的链接、截图说明或其它补充；请勿包含个人敏感信息。
+    validations:
+      required: false
+  - type: checkboxes
+    attributes:
+      label: 提交前确认
+      options:
+        - label: 已去除个人姓名、联系方式、住址等敏感信息
+          required: true
