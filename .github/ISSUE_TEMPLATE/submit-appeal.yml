@@ -1,0 +1,52 @@
+name: 信息申诉
+description: 对已收录事件信息提出更正或复核，来源仅限官方新闻网站
+title: "[申诉] "
+labels: ["申诉"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        请指出需要更正或复核的已收录内容，并提供**官方新闻网站**来源。本站仅依据公开可核实的信息处理，请勿填写个人姓名、联系方式、住址等敏感信息。
+  - type: textarea
+    attributes:
+      label: 事件描述
+      description: 需要更正或复核的事件，以及当前收录内容的简要描述。
+      placeholder: 例如：某事件的「场所处理情况」当前显示为待确认……
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: 来源链接
+      description: 仅接受官方新闻网站的公开报道链接，多个来源请换行填写。
+      placeholder: 每行一个链接，例如 https://www.guancha.cn/...
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: 申诉内容
+      description: 希望更正或复核的具体内容，以及理由。
+      placeholder: 例如：该场所处理情况已于近日公开，建议更新为……
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: 申诉内容佐证
+      description: 可公开核查的佐证，如报道原文摘录、公开文件要点；请勿上传含个人敏感信息的材料。
+      placeholder: 例如：报道第一段提到……
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: 提交时间
+      description: 提交本申诉的日期。
+      placeholder: YYYY-MM-DD
+    validations:
+      required: true
+  - type: checkboxes
+    attributes:
+      label: 提交前确认
+      options:
+        - label: 来源链接来自官方新闻网站，且可公开访问
+          required: true
+        - label: 已去除个人姓名、联系方式、住址等敏感信息
+          required: true

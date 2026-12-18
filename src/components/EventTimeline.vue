@@ -1,9 +1,36 @@
 <script setup>
-const props = defineProps({ events: { type: Array, required: true }, updatedAt: { type: String, default: '' } })
-const expanded = new Set()
-function toggle(id) {
-  if (expanded.has(id)) expanded.delete(id)
-  else expanded.add(id)
+const props = defineProps({
+  events: { type: Array, required: true },
+  updatedAt: { type: String, default: '' },
+})
+
+const followUpLabels = {
+  restaurantResponse: '场所处理情况',
+  penalty: '相关处理信息',
+  ownerHandling: '当事方后续回应',
+}
+const pendingText = '待公开信息确认'
+
+// 将事件经过与后续追踪项合并为一条时光流，按时间顺序呈现
+function flowNodes(event) {
+  const eventNodes = (event.timeline || []).map(step => ({
+    date: step.date,
+    title: step.title,
+    detail: step.detail,
+    kind: 'event',
+    pending: !!step.pending,
+  }))
+  const trackNodes = Object.entries(event.followUp || {}).map(([key, value]) => {
+    const pending = !value || value === pendingText
+    return {
+      date: pending ? '持续追踪' : (event.updatedAt || '最新进展'),
+      title: followUpLabels[key] || key,
+      detail: pending ? pendingText : value,
+      kind: 'track',
+      pending,
+    }
+  })
+  return [...eventNodes, ...trackNodes]
 }
 </script>
 
@@ -14,7 +41,7 @@ function toggle(id) {
         <div>
           <span class="eyebrow">EVENT WATCH</span>
           <h2>事件观察</h2>
-          <p class="section-sub">基于公开来源整理，按时间线持续追踪事件后续。</p>
+          <p class="section-sub">以时光流呈现事件经过与后续追踪，按时间持续更新。</p>
         </div>
         <span v-if="updatedAt" class="updated-tag">数据更新于 {{ updatedAt }}</span>
       </div>
@@ -35,36 +62,24 @@ function toggle(id) {
           </a>
         </div>
 
-        <div class="event-body">
+        <div class="event-flow">
+          <span class="flow-label">时光流</span>
           <ol class="timeline">
-            <li v-for="(step, i) in event.timeline" :key="i" :class="{ pending: step.pending }">
+            <li v-for="(step, i) in flowNodes(event)" :key="i" :class="{ pending: step.pending }">
               <div class="timeline-dot" aria-hidden="true"></div>
               <div class="timeline-content">
-                <span class="timeline-date">{{ step.date }}</span>
+                <div class="flow-meta">
+                  <span class="timeline-date">{{ step.date }}</span>
+                  <span v-if="step.kind === 'track'" class="chip chip-track">
+                    {{ step.pending ? '待确认' : '已确认' }}
+                  </span>
+                </div>
                 <strong>{{ step.title }}</strong>
                 <p>{{ step.detail }}</p>
               </div>
             </li>
           </ol>
-
-          <div class="followup">
-            <h4>后续追踪</h4>
-            <dl>
-              <div>
-                <dt>场所处理情况</dt>
-                <dd>{{ event.followUp.restaurantResponse }}</dd>
-              </div>
-              <div>
-                <dt>相关处理信息</dt>
-                <dd>{{ event.followUp.penalty }}</dd>
-              </div>
-              <div>
-                <dt>当事方后续回应</dt>
-                <dd>{{ event.followUp.ownerHandling }}</dd>
-              </div>
-            </dl>
-            <p class="followup-note">以上仅收录已由公开渠道确认的信息，未经核实一律标注为“待公开信息确认”。</p>
-          </div>
+          <p class="flow-note">以上仅收录已由公开渠道确认的信息，未经核实一律标注为“待公开信息确认”。</p>
         </div>
       </article>
     </div>

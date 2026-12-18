@@ -1,4 +1,4 @@
-# 宠物进餐厅公共事件观察站
+# 宠物进餐厅观察
 # - push:           构建校验静态站点
 # - crontab:        每日追踪公开报道与事件后续，更新数据文件并提交
 # - issue.comment@npc / pull_request.comment@npc: 评论召唤 NPC
@@ -41,7 +41,7 @@ main:
           options:
             maxTurns: 40
             systemPrompt: >-
-              你是「宠物进餐厅公共事件观察站」的数据维护助手。仓库为前端静态站点，
+              你是「宠物进餐厅观察」的数据维护助手。仓库为前端静态站点，
               事件数据在 src/data/events.json。你的职责是依据公开信息维护这份数据，
               严格遵守事实边界与隐私要求。
             userPrompt: >-
