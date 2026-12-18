@@ -139,7 +139,12 @@ h1, h2, h3, h4, p { margin: 0; }
 .event-summary { color: var(--ink-2); font-size: 14px; line-height: 1.8; }
 .source-link { display: inline-block; margin-top: 12px; font-size: 13px; color: var(--accent); font-weight: 600; }
 .source-link:hover { text-decoration: underline; }
-.event-body { display: grid; grid-template-columns: 1.2fr .8fr; gap: 36px; padding: 28px 32px 32px; }
+.event-flow { padding: 26px 32px 30px; }
+.flow-label { display: inline-block; font-size: 11px; font-weight: 700; letter-spacing: .14em; color: var(--accent); margin-bottom: 18px; }
+.flow-meta { display: flex; align-items: center; gap: 8px; }
+.chip-track { font-size: 10px; padding: 3px 9px; background: var(--paper-2); color: var(--muted); }
+.timeline li:not(.pending) .chip-track { background: #e7f8f5; color: #0e8f80; }
+.flow-note { font-size: 11px; color: var(--muted); line-height: 1.6; margin-top: 18px; padding-top: 14px; border-top: 1px solid var(--line); }
 
 .timeline { list-style: none; margin: 0; padding: 0 0 0 4px; }
 .timeline li { position: relative; padding: 0 0 22px 26px; border-left: 1px solid var(--line); }
@@ -150,14 +155,6 @@ h1, h2, h3, h4, p { margin: 0; }
 .timeline-date { font-size: 11px; color: var(--muted); }
 .timeline-content strong { font-size: 14px; }
 .timeline-content p { font-size: 13px; color: var(--ink-2); line-height: 1.7; }
-
-.followup { background: var(--paper-2); border-radius: 12px; padding: 20px; }
-.followup h4 { font-size: 14px; margin-bottom: 14px; }
-.followup dl { margin: 0; display: flex; flex-direction: column; gap: 12px; }
-.followup dl div { border-top: 1px solid var(--line); padding-top: 10px; }
-.followup dt { font-size: 12px; color: var(--muted); margin-bottom: 3px; }
-.followup dd { margin: 0; font-size: 13px; font-weight: 600; }
-.followup-note { font-size: 11px; color: var(--muted); line-height: 1.6; margin-top: 14px; }
 
 /* Law */
 .law-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
@@ -211,7 +208,7 @@ h1, h2, h3, h4, p { margin: 0; }
 
 @media (max-width: 900px) {
   .nav { display: none; }
-  .hero-inner, .event-body, .submit-grid, .faq-wrap { grid-template-columns: 1fr; }
+  .hero-inner, .submit-grid, .faq-wrap { grid-template-columns: 1fr; }
   .hero-panel { display: none; }
   .law-grid, .stats-inner { grid-template-columns: 1fr; }
   .stat { border-left: 0; padding-left: 0; }
@@ -220,6 +217,6 @@ h1, h2, h3, h4, p { margin: 0; }
 @media (max-width: 600px) {
   .wrap { width: calc(100% - 32px); }
   .header-actions .btn-ghost { display: none; }
-  .event-top, .event-body { padding: 22px 20px; }
+  .event-top, .event-flow { padding: 22px 20px; }
   .section-head { flex-direction: column; align-items: flex-start; }
 }

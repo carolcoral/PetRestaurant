@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 提交线索 / 信息申诉
+    url: https://cnb.cool/xindu.site/PetRestaurant/-/issues/new
+    about: 请选择「提交线索」或「信息申诉」模板，按提示填写必填信息
