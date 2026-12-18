@@ -1,0 +1,25 @@
+{
+  "updatedAt": "2026-12-18",
+  "events": [
+    {
+      "id": "obs-2026-001",
+      "title": "公开报道：宠物随行进入餐饮场所引发讨论",
+      "date": "2026-12-18",
+      "sourceType": "新闻报道",
+      "source": "观察者网",
+      "sourceUrl": "https://www.guancha.cn/ZhengZhi/2026_12_18_912920.shtml",
+      "status": "tracking",
+      "statusLabel": "持续追踪中",
+      "summary": "据公开报道，一起宠物随主人进入餐厅的事件引发社会关注，讨论焦点集中在餐饮场所的卫生规范、经营者管理责任与公共文明边界。相关事实以原始报道为准。",
+      "timeline": [
+        { "date": "2026-12-18", "title": "事件经媒体报道后引发关注", "detail": "公开报道披露事件经过，社会舆论聚焦餐饮场所的公共卫生与法规适用问题。" },
+        { "date": "2026-12-18", "title": "后续处理进展持续追踪中", "detail": "本站将关注涉事场所的整改说明、相关管理部门的处理信息及当事各方的后续回应，并依据公开来源更新。", "pending": true }
+      ],
+      "followUp": {
+        "restaurantResponse": "待公开信息确认",
+        "penalty": "待公开信息确认",
+        "ownerHandling": "待公开信息确认"
+      }
+    }
+  ]
+}

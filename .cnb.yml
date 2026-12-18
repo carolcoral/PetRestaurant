@@ -1,0 +1,69 @@
+# 宠物进餐厅公共事件观察站
+# - push:           构建校验静态站点
+# - crontab:        每日追踪公开报道与事件后续，更新数据文件并提交
+# - issue.comment@npc / pull_request.comment@npc: 评论召唤 NPC
+
+$:
+  issue.comment@npc:
+    - docker:
+        image: cnbcool/default-npc:latest
+      stages:
+        - name: npc go
+          type: npc:go
+  pull_request.comment@npc:
+    - docker:
+        image: cnbcool/default-npc:latest
+      stages:
+        - name: npc go
+          type: npc:go
+
+main:
+  push:
+    - name: build-site
+      docker:
+        image: node:22
+      stages:
+        - name: install-and-build
+          script: |
+            npm install
+            npm run check:data
+            npm run build
+
+  # 每天 09:00（Asia/Shanghai）执行；分支必须为明确的 main，glob 不生效
+  "crontab: 0 9 * * *":
+    - name: track-events
+      docker:
+        image: cnbcool/default-npc:latest
+      stages:
+        - name: collect-and-track
+          type: npc:go
+          timeout: 30m
+          options:
+            maxTurns: 40
+            systemPrompt: >-
+              你是「宠物进餐厅公共事件观察站」的数据维护助手。仓库为前端静态站点，
+              事件数据在 src/data/events.json。你的职责是依据公开信息维护这份数据，
+              严格遵守事实边界与隐私要求。
+            userPrompt: >-
+              执行每日事件采集与后续追踪，步骤如下：
+
+              1. 读取 src/data/events.json，了解已收录事件及其追踪状态。
+              2. 通过联网检索，查找「宠物进入餐厅 / 餐饮场所」相关的最新公开新闻报道，
+                 重点关注已知事件的后续：涉事场所的整改与处理、公开披露的处罚信息、
+                 当事各方的后续回应。参考来源示例：
+                 https://www.guancha.cn/ZhengZhi/2026_12_18_912920.shtml
+              3. 仅采纳可由公开来源核实的进展：
+                 - 有明确公开出处的，更新对应事件的 timeline 与 followUp 字段，
+                   把待确认项替换为公开披露的事实，并写明来源与时间；
+                 - 发现新的、有公开报道的事件，按现有结构新增一条记录（sourceType 为
+                   「新闻报道」，附上 sourceUrl），状态设为 tracking；
+                 - 没有可核实的新进展时不改动数据文件。
+              4. 硬性约束：
+                 - 绝不编造、推测或填充处罚与处理结果；无公开信息一律保留
+                   「待公开信息确认」；
+                 - 不得写入任何个人姓名、联系方式、住址、车牌等敏感信息；地点只到城市或区域；
+                 - 保持 JSON 合法，字段结构与现有记录一致，更新 updatedAt 为当天日期。
+              5. 修改后执行 npm run check:data 与 npm run build 校验，
+                 校验通过后提交到当前分支（main），提交信息用
+                 「chore(data): 更新事件追踪数据 YYYY-MM-DD」；
+                 若无改动则无需提交，任务正常结束。
