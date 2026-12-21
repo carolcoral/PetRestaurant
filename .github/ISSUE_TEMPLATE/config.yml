@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: 提交线索 / 信息申诉
+    url: https://github.com/carolcoral/PetRestaurant/issues/new
+    about: 提交线索或申诉请选择对应专用模板；反馈其它问题可直接创建 Issue

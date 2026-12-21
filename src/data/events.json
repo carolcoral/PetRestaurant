@@ -1,0 +1,728 @@
+{
+  "updatedAt": "2026-12-21",
+  "events": [
+    {
+      "id": "douyin-2026-001",
+      "title": "安徽马鞍山一饭店宠物狗上桌就餐，官方通报属实并责令整改消杀",
+      "date": "2026-04-06",
+      "channel": "douyin",
+      "sourceType": "抖音曝光",
+      "source": "抖音",
+      "sourceUrl": "https://www.douyin.com/video/7625630975271177472",
+      "officialSource": {
+        "authority": "reprint_bulletin",
+        "basis": "中国食品安全网（中国食品安全报社主办，互联网新闻信息服务许可证）与光明网（光明日报社主办的中央重点新闻网站）正文完整刊载马鞍山市花山区市场监督管理局2026年4月6日情况通报，内容出自官方通报正文。",
+        "authorityBody": "马鞍山市花山区市场监督管理局"
+      },
+      "status": "resolved",
+      "statusLabel": "已办结",
+      "summary": "据抖音平台曝光视频及官方通报，2026年4月，安徽马鞍山一饭店被指有宠物狗上桌就餐。4月6日，马鞍山市花山区市场监督管理局通报，经查消费者举报情况属实，依据《食品安全法》《马鞍山市养犬管理条例》现场责令商家立即整改，对就餐场所、餐具等进行全面消杀，商家已按相关规定完成整改。",
+      "timeline": [
+        {
+          "date": "2026-04-06",
+          "title": "抖音视频曝光宠物狗上桌就餐",
+          "detail": "据抖音平台视频，安徽马鞍山一饭店被曝有宠物狗上桌就餐，引发网友关注。"
+        },
+        {
+          "date": "2026-04-06",
+          "title": "官方通报属实并责令整改",
+          "detail": "4月6日，马鞍山市花山区市场监督管理局通报，经查消费者举报情况属实，现场责令商家立即整改，严格落实食品安全主体责任，对就餐场所、餐具等进行全面消杀。"
+        },
+        {
+          "date": "2026-04-07",
+          "title": "商家已完成整改",
+          "detail": "通报称截至目前商家已按相关规定完成整改；市场监管部门表示将持续加大市场监管力度，呼吁文明理性携宠物出行。"
+        }
+      ],
+      "followUp": {
+        "restaurantResponse": "商家已按相关规定完成整改，对就餐场所、餐具等进行全面消杀。",
+        "penalty": "待公开信息确认",
+        "ownerHandling": "待公开信息确认"
+      },
+      "images": [
+        {
+          "url": "#illustration",
+          "alt": "餐饮场所与宠物主题示意图",
+          "caption": "示意图（非事件现场照片）"
+        }
+      ],
+      "sources": [
+        {
+          "name": "抖音（曝光视频）",
+          "url": "https://www.douyin.com/video/7625630975271177472"
+        },
+        {
+          "name": "中国食品安全网",
+          "url": "https://www.cfsn.cn/news/detail/28/343020.html"
+        },
+        {
+          "name": "光明网",
+          "url": "https://m.gmw.cn/2026-04/07/content_1304407634.htm"
+        },
+        {
+          "name": "中华网",
+          "url": "https://news.china.com/socialgd/10000169/20260407/49389727.html"
+        }
+      ],
+      "subject": {
+        "restaurant": "",
+        "region": "安徽马鞍山",
+        "mall": "",
+        "location": "花山区"
+      },
+      "evidence": {
+        "status": "verified",
+        "subject": {
+          "restaurant": {
+            "pending": true
+          },
+          "region": {
+            "sourceUrl": "https://www.cfsn.cn/news/detail/28/343020.html",
+            "quote": "4月6日，安徽马鞍山花山区市场监督管理局发布情况通报：近日，媒体报道“马鞍山一饭店宠物狗上桌就餐”，我局高度重视，第一时间赴现场开展调查核实。"
+          },
+          "mall": {
+            "pending": true
+          },
+          "location": {
+            "sourceUrl": "https://www.cfsn.cn/news/detail/28/343020.html",
+            "quote": "4月6日，安徽马鞍山花山区市场监督管理局发布情况通报。"
+          }
+        },
+        "summary": {
+          "sourceUrl": "https://www.cfsn.cn/news/detail/28/343020.html",
+          "quote": "经查，消费者举报情况属实。我局根据《中华人民共和国食品安全法》《马鞍山市养犬管理条例》等相关规定，现场责令商家立即整改，严格落实食品安全主体责任，对就餐场所、餐具等进行全面消杀。截至目前，商家已按相关规定完成整改。"
+        },
+        "images": [
+          {
+            "pending": true
+          }
+        ],
+        "timeline": [
+          {
+            "sourceUrl": "https://news.china.com/socialgd/10000169/20260407/49389727.html",
+            "quote": "安徽马鞍山花山区市场监督管理局4月6日通报，近日媒体报道了“马鞍山一饭店宠物狗上桌就餐”的情况。"
+          },
+          {
+            "sourceUrl": "https://www.cfsn.cn/news/detail/28/343020.html",
+            "quote": "经查，消费者举报情况属实。我局根据《中华人民共和国食品安全法》《马鞍山市养犬管理条例》等相关规定，现场责令商家立即整改，严格落实食品安全主体责任，对就餐场所、餐具等进行全面消杀。"
+          },
+          {
+            "sourceUrl": "https://www.cfsn.cn/news/detail/28/343020.html",
+            "quote": "截至目前，商家已按相关规定完成整改。我局将持续加大市场监管力度，坚决维护消费者合法权益。"
+          }
+        ],
+        "followUp": {
+          "restaurantResponse": {
+            "sourceUrl": "https://www.cfsn.cn/news/detail/28/343020.html",
+            "quote": "截至目前，商家已按相关规定完成整改。"
+          },
+          "penalty": {
+            "pending": true
+          },
+          "ownerHandling": {
+            "pending": true
+          }
+        }
+      },
+      "douyinSource": {
+        "platform": "抖音",
+        "videoUrl": "https://www.douyin.com/video/7625630975271177472",
+        "authorNickname": "",
+        "publishedAt": "2026-04-06",
+        "note": "发布平台为抖音；官方通报未披露发布账号昵称，按脱敏与不编造原则留空；发布时间据官方通报日期标注，精确时分秒未公开；图片展示为抖音视频默认封面（第一帧），来自视频分享页元数据。",
+        "coverUrl": "https://p26-sign.douyinpic.com/tos-cn-i-dy/a3b72313dca147bfb66a0d0a5aef4001~tplv-dy-resize-walign-adapt-aq:540:q75.webp?lk3s=138a59ce&x-expires=1799046000&x-signature=L19miGuSaxaOUBHFDSZLHD%2FAHFQ%3D&from=327834062&s=PackSourceEnum_DOUYIN_REFLOW&se=false&sc=cover&biz_tag=aweme_video&l=202612211549466E5FF894E48A6A2436A6"
+      }
+    },
+    {
+      "id": "douyin-2026-002",
+      "title": "浙江温岭一牛排店顾客带狗上桌并用筷子喂食，监管部门介入调查",
+      "date": "2026-02-26",
+      "channel": "douyin",
+      "sourceType": "抖音曝光",
+      "source": "抖音",
+      "sourceUrl": "https://www.douyin.com/video/7611822195324489011",
+      "officialSource": {
+        "authority": "licensed_media",
+        "basis": "北京时间（北京广播电视台主办，网上传播视听节目许可证0103028号）报道，正文引述商场回应与当地市场监督管理所「已介入调查，后续以官方通报为准」的处置。",
+        "authorityBody": ""
+      },
+      "status": "tracking",
+      "statusLabel": "持续追踪中",
+      "summary": "据抖音平台曝光视频及北京时间报道，2026年2月26日，浙江台州温岭万达广场一牛排餐厅内，有顾客带宠物狗进店并抱上餐椅，直接用自己的筷子给狗喂食，引发网友强烈不适。商场工作人员称该商场为宠物友好商场，能否进店由商户自行决定；当地市场监督管理所已介入调查，后续以官方通报为准。",
+      "timeline": [
+        {
+          "date": "2026-02-26",
+          "title": "顾客带狗上桌并用筷子喂食引发关注",
+          "detail": "据抖音视频及北京时间报道，2月26日，浙江台州温岭万达广场一牛排餐厅内，有顾客带宠物狗进店，还把狗抱上餐椅，直接用自己的筷子给狗喂食，画面引发网友强烈不适。"
+        },
+        {
+          "date": "2026-02-27",
+          "title": "商场回应、市场监管所介入调查",
+          "detail": "商场工作人员表示，该商场是宠物友好商场，宠物可进入，能否进店由商户自行决定；温岭市城东市场监督管理所工作人员表示正在对此事进行调查，后续以官方发布为准。"
+        }
+      ],
+      "followUp": {
+        "restaurantResponse": "待公开信息确认",
+        "penalty": "待公开信息确认",
+        "ownerHandling": "待公开信息确认"
+      },
+      "images": [
+        {
+          "url": "#illustration",
+          "alt": "餐饮场所与宠物主题示意图",
+          "caption": "示意图（非事件现场照片）"
+        }
+      ],
+      "sources": [
+        {
+          "name": "抖音（曝光视频）",
+          "url": "https://www.douyin.com/video/7611822195324489011"
+        },
+        {
+          "name": "北京时间",
+          "url": "https://item.btime.com/437ql2ah1819fdogp7l9qn2v84p"
+        },
+        {
+          "name": "中华网",
+          "url": "https://news.china.com/socialgd/10000169/20260227/49276492.html"
+        }
+      ],
+      "subject": {
+        "restaurant": "豪德亨牛排自助餐厅（台州温岭万达广场店）",
+        "region": "浙江台州温岭",
+        "mall": "万达广场",
+        "location": ""
+      },
+      "evidence": {
+        "status": "verified",
+        "subject": {
+          "restaurant": {
+            "sourceUrl": "https://news.china.com/socialgd/10000169/20260227/49276492.html",
+            "quote": "视频发布者表示，事件发生在豪德亨牛排自助餐厅（台州温岭万达广场店），他当时也在这家餐厅用餐，并坐在那家人对面。"
+          },
+          "region": {
+            "sourceUrl": "https://item.btime.com/437ql2ah1819fdogp7l9qn2v84p",
+            "quote": "2月26日，浙江台州温岭万达广场一牛排餐厅内，有顾客带宠物狗进店，还把狗抱上餐椅，直接用自己的筷子给狗喂食。"
+          },
+          "mall": {
+            "sourceUrl": "https://item.btime.com/437ql2ah1819fdogp7l9qn2v84p",
+            "quote": "2月26日，浙江台州温岭万达广场一牛排餐厅内，有顾客带宠物狗进店，还把狗抱上餐椅，直接用自己的筷子给狗喂食。"
+          },
+          "location": {
+            "pending": true
+          }
+        },
+        "summary": {
+          "sourceUrl": "https://item.btime.com/437ql2ah1819fdogp7l9qn2v84p",
+          "quote": "2月26日，浙江台州温岭万达广场一牛排餐厅内，有顾客带宠物狗进店，还把狗抱上餐椅，直接用自己的筷子给狗喂食，画面引发网友强烈不适。商场工作人员表示，该商场是宠物友好商场，宠物可进入，能否进店由商户自行决定。当地市场监管所已介入调查，后续将以官方通报为准。"
+        },
+        "images": [
+          {
+            "pending": true
+          }
+        ],
+        "timeline": [
+          {
+            "sourceUrl": "https://item.btime.com/437ql2ah1819fdogp7l9qn2v84p",
+            "quote": "2月26日，浙江台州温岭万达广场一牛排餐厅内，有顾客带宠物狗进店，还把狗抱上餐椅，直接用自己的筷子给狗喂食，画面引发网友强烈不适。"
+          },
+          {
+            "sourceUrl": "https://item.btime.com/437ql2ah1819fdogp7l9qn2v84p",
+            "quote": "商场工作人员表示，该商场是宠物友好商场，宠物可进入，能否进店由商户自行决定。当地市场监管所已介入调查，后续将以官方通报为准。"
+          }
+        ],
+        "followUp": {
+          "restaurantResponse": {
+            "pending": true
+          },
+          "penalty": {
+            "pending": true
+          },
+          "ownerHandling": {
+            "pending": true
+          }
+        }
+      },
+      "douyinSource": {
+        "platform": "抖音",
+        "videoUrl": "https://www.douyin.com/video/7611822195324489011",
+        "authorNickname": "",
+        "publishedAt": "2026-02-26",
+        "note": "发布平台为抖音；公开报道仅以「视频发布者/网友」指代，未披露抖音账号昵称，按脱敏与不编造原则留空；发布时间据公开报道所述视频发布日标注；图片展示为抖音视频默认封面（第一帧），来自视频分享页元数据。",
+        "coverUrl": "https://p11-sign.douyinpic.com/tos-cn-i-dy/668201d57f104e5db537a64f781c33bb~tplv-dy-resize-walign-adapt-aq:540:q75.webp?lk3s=138a59ce&x-expires=1799046000&x-signature=XzTgGkSRqf2OhroSn5W8G5dYDuc%3D&from=327834062&s=PackSourceEnum_DOUYIN_REFLOW&se=false&sc=cover&biz_tag=aweme_video&l=20261221154947127A2B5C6E407EA02BC2"
+      }
+    },
+    {
+      "id": "obs-2026-002",
+      "title": "宠物随主人进入火锅店并坐上餐椅引争议，涉事门店被永久关停",
+      "date": "2026-12-18",
+      "sourceType": "新闻报道",
+      "source": "观察者网",
+      "sourceUrl": "https://www.guancha.cn/ZhengZhi/2026_12_18_912920.shtml",
+      "officialSource": {
+        "authority": "licensed_media",
+        "basis": "观察者网页脚公示「互联网新闻信息服务许可证：31220170001」，为持国家网信办颁发许可证的新闻机构；正文为对南京火锅店事件的原创报道。"
+      },
+      "status": "tracking",
+      "statusLabel": "持续追踪中",
+      "summary": "据观察者网报道，12月15日，江苏南京一女子带宠物狗进入火锅店就餐并让狗直接坐在餐厅座椅上，店方劝阻未果。十尾鲜自助小火锅发布致歉声明，宣布永久关停涉事门店并对店长及管理组作出处理；涉事门店所在的万谷慧商场运营公司发布《致歉及整改公告》。辖区派出所表示将在调查取证后依法处理，具体处罚信息待公开确认。",
+      "timeline": [
+        {
+          "date": "2026-12-15",
+          "title": "带狗进店并坐上餐椅，视频引发关注",
+          "detail": "据观察者网，12月15日，一段发生在江苏南京的视频引发关注：一名女子带着宠物狗进入火锅店就餐，让狗直接坐在餐厅座椅上，不少网友感到愤怒。 声明提到门店多处设置了“宠物留步”提示，店长也曾劝阻，但没有奏效。"
+        },
+        {
+          "date": "2026-12-16",
+          "title": "品牌致歉、门店永久关停，商场发布整改公告",
+          "detail": "十尾鲜自助小火锅发布致歉声明，宣布永久关停涉事门店，并对店长及管理组作出处理；万谷慧商场运营公司发布《致歉及整改公告》，宣布6条整改措施。"
+        },
+        {
+          "date": "持续追踪",
+          "title": "警方调查处理结果待公开",
+          "detail": "据新京报报道，辖区派出所工作人员表示针对该顾客携犬进入饭店行为，将在调查取证后依法处理；具体处罚信息待公开确认。",
+          "pending": true
+        }
+      ],
+      "followUp": {
+        "restaurantResponse": "十尾鲜自助小火锅发布致歉声明，宣布永久关停涉事门店，并对店长及管理组作出处理；万谷慧商场运营公司发布《致歉及整改公告》，宣布6条整改措施。",
+        "penalty": "待公开信息确认",
+        "ownerHandling": "店长曾对该顾客进行劝阻但未奏效，店长及管理组被作出处理。"
+      },
+      "images": [
+        {
+          "url": "https://i.guancha.cn/news/mainland/84d20276703f42799a333317ee66d12c.png/newscontent",
+          "alt": "观察者网报道配图：南京火锅店宠物上餐椅事件视频截图",
+          "caption": "图片来源：观察者网"
+        }
+      ],
+      "sources": [
+        {
+          "name": "观察者网",
+          "url": "https://www.guancha.cn/ZhengZhi/2026_12_18_912920.shtml",
+          "imageUrl": "https://i.guancha.cn/news/mainland/84d20276703f42799a333317ee66d12c.png/newscontent"
+        },
+        {
+          "name": "新京报",
+          "url": ""
+        },
+        {
+          "name": "红星新闻",
+          "url": ""
+        }
+      ],
+      "subject": {
+        "restaurant": "十尾鲜自助小火锅",
+        "region": "江苏南京",
+        "mall": "万谷慧商场",
+        "location": ""
+      },
+      "evidence": {
+        "status": "verified",
+        "subject": {
+          "restaurant": {
+            "sourceUrl": "https://www.guancha.cn/ZhengZhi/2026_12_18_912920.shtml",
+            "quote": "随后，十尾鲜自助小火锅发布致歉声明，宣布永久关停涉事门店，并对店长及管理组作出处理。"
+          },
+          "region": {
+            "sourceUrl": "https://www.guancha.cn/ZhengZhi/2026_12_18_912920.shtml",
+            "quote": "12月15日，一段发生在江苏南京的视频引发关注。"
+          },
+          "mall": {
+            "sourceUrl": "https://www.guancha.cn/ZhengZhi/2026_12_18_912920.shtml",
+            "quote": "据红星新闻报道，12月16日，涉事门店所在的万谷慧商场运营公司发布了《致歉及整改公告》，宣布6条整改措施。"
+          },
+          "location": {
+            "pending": true
+          }
+        },
+        "summary": {
+          "sourceUrl": "https://www.guancha.cn/ZhengZhi/2026_12_18_912920.shtml",
+          "quote": "12月15日，一段发生在江苏南京的视频引发关注。一名女子带着宠物狗进入火锅店就餐，让狗直接坐在餐厅座椅上。"
+        },
+        "images": [
+          {
+            "sourceUrl": "https://www.guancha.cn/ZhengZhi/2026_12_18_912920.shtml",
+            "quote": "观察者网报道正文配图（视频截图，图片直链来自该报道）。"
+          }
+        ],
+        "timeline": [
+          {
+            "sourceUrl": "https://www.guancha.cn/ZhengZhi/2026_12_18_912920.shtml",
+            "quote": "12月15日，一段发生在江苏南京的视频引发关注。一名女子带着宠物狗进入火锅店就餐，让狗直接坐在餐厅座椅上。 声明特别提到，门店多处设置了“宠物留步”提示，店长也曾对该顾客进行劝阻，但没有奏效。"
+          },
+          {
+            "sourceUrl": "https://www.guancha.cn/ZhengZhi/2026_12_18_912920.shtml",
+            "quote": "随后，十尾鲜自助小火锅发布致歉声明，宣布永久关停涉事门店，并对店长及管理组作出处理；万谷慧商场运营公司发布了《致歉及整改公告》，宣布6条整改措施。"
+          },
+          {
+            "sourceUrl": "https://www.guancha.cn/ZhengZhi/2026_12_18_912920.shtml",
+            "quote": "据新京报报道，12月16日，辖区派出所工作人员表示针对该顾客携犬进入饭店行为，将在调查取证后依法处理。"
+          }
+        ],
+        "followUp": {
+          "restaurantResponse": {
+            "sourceUrl": "https://www.guancha.cn/ZhengZhi/2026_12_18_912920.shtml",
+            "quote": "随后，十尾鲜自助小火锅发布致歉声明，宣布永久关停涉事门店，并对店长及管理组作出处理。"
+          },
+          "penalty": {
+            "pending": true
+          },
+          "ownerHandling": {
+            "sourceUrl": "https://www.guancha.cn/ZhengZhi/2026_12_18_912920.shtml",
+            "quote": "声明特别提到，门店多处设置了“宠物留步”提示，店长也曾对该顾客进行劝阻，但没有奏效……并对店长及管理组作出处理。"
+          }
+        }
+      },
+      "channel": "news"
+    },
+    {
+      "id": "obs-2026-003",
+      "title": "长沙一顾客用餐盘投喂宠物犬，门店封存销毁餐具并全额退费十倍补偿",
+      "date": "2026-08-10",
+      "sourceType": "新闻报道",
+      "source": "新浪新闻（转载小菜园官方情况说明）",
+      "sourceUrl": "https://k.sina.cn/article_1653603955_628ffe7301901wrsy.html",
+      "officialSource": {
+        "authority": "reprint_bulletin",
+        "basis": "新浪新闻报道正文完整转载「小菜园长沙岳麓王府井店」发布的《关于顾客用餐盘投喂宠物狗的情况说明》，内容为该企业官方声明，非新浪自行采编。",
+        "authorityBody": "小菜园长沙岳麓王府井店（官方情况说明发布主体）"
+      },
+      "status": "tracking",
+      "statusLabel": "持续追踪中",
+      "summary": "据新浪新闻转载的小菜园官方情况说明，2026年8月10日，长沙小菜园新徽菜（岳麓王府井店）一顾客携带宠物进店用餐并使用餐盘喂狗。门店致歉，向市场监管部门报备后封存并销毁全部餐具，对涉事时段用餐顾客全额退还餐费并给予十倍餐费补偿。行政处罚信息未见公开披露。",
+      "timeline": [
+        {
+          "date": "2026-08-10",
+          "title": "顾客携带宠物进店并用餐盘喂食",
+          "detail": "据小菜园官方情况说明，8月10日13时许涉事顾客携带小型宠物进入门店；服务人员巡场发现该顾客正在使用餐盘对宠物进行喂食，第一时间阻止时餐盘已被宠物使用。"
+        },
+        {
+          "date": "2026-08-11",
+          "title": "门店致歉、销毁餐具并退费补偿",
+          "detail": "小菜园新徽菜官方账号发布情况说明致歉：向市场监管部门报备后指导门店封存并销毁全部餐具；对涉事时段用餐顾客全部退还餐费并进行十倍餐费补偿；全国门店重新张贴禁止携带宠物进店标识并加强员工培训。"
+        }
+      ],
+      "followUp": {
+        "restaurantResponse": "小菜园发布情况说明致歉，向市场监管部门报备后指导门店封存并销毁全部餐具。",
+        "penalty": "待公开信息确认",
+        "ownerHandling": "对涉事时间段用餐的所有顾客，全部退还当餐餐费，并进行十倍餐费补偿。"
+      },
+      "images": [
+        {
+          "url": "https://n.sinaimg.cn/sinakd20260811s/793/w504h289/20260811/2cac-4b6f46ec22ecc8f386aec02ac5742490.png",
+          "alt": "新浪新闻报道配图：长沙小菜园顾客用餐盘喂狗事件",
+          "caption": "图片来源：新浪新闻"
+        }
+      ],
+      "sources": [
+        {
+          "name": "新浪新闻",
+          "url": "https://k.sina.cn/article_1653603955_628ffe7301901wrsy.html",
+          "imageUrl": "https://n.sinaimg.cn/sinakd20260811s/793/w504h289/20260811/2cac-4b6f46ec22ecc8f386aec02ac5742490.png"
+        },
+        {
+          "name": "凤凰网视频",
+          "url": "https://v.ifeng.com/c/8vcXw6fLwbA"
+        }
+      ],
+      "subject": {
+        "restaurant": "小菜园新徽菜（长沙岳麓王府井店）",
+        "region": "湖南长沙",
+        "mall": "王府井",
+        "location": "岳麓区"
+      },
+      "evidence": {
+        "status": "verified",
+        "subject": {
+          "restaurant": {
+            "sourceUrl": "https://k.sina.cn/article_1653603955_628ffe7301901wrsy.html",
+            "quote": "近日，有媒体报道我司(小菜园长沙岳麓王府井店)，有顾客使用餐具投喂宠物的相关情况。"
+          },
+          "region": {
+            "sourceUrl": "https://k.sina.cn/article_1653603955_628ffe7301901wrsy.html",
+            "quote": "8月10日，湖南长沙，网传有顾客在小菜园新徽菜（岳麓王府井店）用餐盘喂狗引发热议。"
+          },
+          "mall": {
+            "sourceUrl": "https://k.sina.cn/article_1653603955_628ffe7301901wrsy.html",
+            "quote": "我司决定，于8月10日在长沙岳麓王府井店涉事时间段用餐的所有顾客，全部退还当餐餐费，并进行十倍餐费补偿。"
+          },
+          "location": {
+            "sourceUrl": "https://k.sina.cn/article_1653603955_628ffe7301901wrsy.html",
+            "quote": "近日，有媒体报道我司(小菜园长沙岳麓王府井店)，有顾客使用餐具投喂宠物的相关情况。"
+          }
+        },
+        "summary": {
+          "sourceUrl": "https://k.sina.cn/article_1653603955_628ffe7301901wrsy.html",
+          "quote": "2026年8月10日13时许，涉事顾客携带小型宠物进入小菜园长沙岳麓王府井店进行用餐……服务人员巡场发现该顾客正在使用餐盘对宠物进行喂食。"
+        },
+        "images": [
+          {
+            "sourceUrl": "https://k.sina.cn/article_1653603955_628ffe7301901wrsy.html",
+            "quote": "新浪新闻报道配图（该报道正文图片直链）。"
+          }
+        ],
+        "timeline": [
+          {
+            "sourceUrl": "https://k.sina.cn/article_1653603955_628ffe7301901wrsy.html",
+            "quote": "2026年8月10日13时许，涉事顾客携带小型宠物进入小菜园长沙岳麓王府井店进行用餐。当值服务人员未及时发现相关情况。涉事顾客用餐期间，服务人员巡场发现该顾客正在使用餐盘对宠物进行喂食。"
+          },
+          {
+            "sourceUrl": "https://k.sina.cn/article_1653603955_628ffe7301901wrsy.html",
+            "quote": "8月11日，“小菜园新徽菜”官方账号发布关于小菜园长沙岳麓王府井店顾客用餐盘投喂宠物狗的情况说明……全部退还当餐餐费，并进行十倍餐费补偿。"
+          }
+        ],
+        "followUp": {
+          "restaurantResponse": {
+            "sourceUrl": "https://k.sina.cn/article_1653603955_628ffe7301901wrsy.html",
+            "quote": "我司立即启动食品安全相关预案，向市场监管部门进行报备后指导门店第一时间封存并销毁全部餐具。"
+          },
+          "penalty": {
+            "pending": true
+          },
+          "ownerHandling": {
+            "sourceUrl": "https://k.sina.cn/article_1653603955_628ffe7301901wrsy.html",
+            "quote": "我司决定，于8月10日在长沙岳麓王府井店涉事时间段用餐的所有顾客，全部退还当餐餐费，并进行十倍餐费补偿。"
+          }
+        }
+      },
+      "channel": "news"
+    },
+    {
+      "id": "obs-2026-004",
+      "title": "沈阳一餐厅宠物犬进店上桌就餐，门店致歉停业整改并被依法处罚",
+      "date": "2026-06-16",
+      "sourceType": "新闻报道",
+      "source": "极目新闻（大众网转载）",
+      "sourceUrl": "https://www.dzwww.com/news/yw/202606/t20260617_17848600.htm",
+      "officialSource": {
+        "authority": "local_news",
+        "basis": "光明网（光明日报社主办的中央重点新闻网站，许可证 10120170011）与大众网（山东省互联网传媒集团主办的地方重点新闻网站）报道，正文引述属地市监所「已依法对该企业进行处罚，并责令开展全面消杀」的官方处置。",
+        "authorityBody": "属地市场监督管理所（处罚与消杀处置发布方）"
+      },
+      "status": "tracking",
+      "statusLabel": "持续追踪中",
+      "summary": "据极目新闻报道，辽宁沈阳铁西区一家老四季门店内，一男子将宠物狗带到餐桌上吃饭并喂食。老四季官方公众号致歉，事发当日停业整改并聘请专业消杀公司全面消杀。6月17日，辖区市场监管所表示已依法对该企业进行处罚，并责令涉事商家开展全面消杀。",
+      "timeline": [
+        {
+          "date": "2026-06-16",
+          "title": "宠物犬进店上桌就餐引发关注",
+          "detail": "据极目新闻，网友发视频称在辽宁沈阳铁西区的一家老四季门店内，一男子将宠物狗带到餐桌上吃饭，还给狗喂食，网友认为存在卫生隐患。"
+        },
+        {
+          "date": "2026-06-16",
+          "title": "品牌深夜致歉、门店停业整改",
+          "detail": "6月16日深夜，老四季官方微信公众号发文回应，已于事发当日停业整改，聘请专业消杀公司进行全面消杀清洁，并向全体消费者致歉。"
+        },
+        {
+          "date": "2026-06-17",
+          "title": "市场监管部门依法处罚",
+          "detail": "极目新闻从辖区市场监管所获悉，市监部门已依法对该企业进行处罚，并责令涉事商家开展全面消杀。处罚金额等具体信息未见公开披露。"
+        }
+      ],
+      "followUp": {
+        "restaurantResponse": "老四季发布致歉信，事发当日停业整改，聘请专业消杀公司进行全面消杀清洁，并开展常态化自查自纠。",
+        "penalty": "市监部门已依法对该企业进行处罚，并责令涉事商家开展全面消杀；处罚金额等具体信息未见公开披露。",
+        "ownerHandling": "待公开信息确认"
+      },
+      "images": [
+        {
+          "url": "https://imgm.gmw.cn/attachement/jpg/site215/20260618/5178520022861038092.jpg",
+          "alt": "沈阳老四季门店宠物犬上桌就餐报道配图",
+          "caption": "图片来源：光明网报道正文配图",
+          "sourceName": "光明网",
+          "sourceUrl": "https://m.gmw.cn/2026-06/18/content_1304500626.htm"
+        }
+      ],
+      "sources": [
+        {
+          "name": "极目新闻（大众网转载）",
+          "url": "https://www.dzwww.com/news/yw/202606/t20260617_17848600.htm"
+        },
+        {
+          "name": "中华网",
+          "url": "https://news.china.com/socialgd/10000169/20260617/49554348.html"
+        },
+        {
+          "name": "光明网",
+          "url": "https://m.gmw.cn/2026-06/18/content_1304500626.htm",
+          "imageUrl": "https://imgm.gmw.cn/attachement/jpg/site215/20260618/5178520022861038092.jpg"
+        }
+      ],
+      "subject": {
+        "restaurant": "老四季（沈辽东路店）",
+        "region": "辽宁沈阳",
+        "mall": "",
+        "location": "铁西区"
+      },
+      "evidence": {
+        "status": "verified",
+        "subject": {
+          "restaurant": {
+            "sourceUrl": "https://www.dzwww.com/news/yw/202606/t20260617_17848600.htm",
+            "quote": "近日，网友发视频称，在辽宁沈阳铁西区的一家老四季门店内，一男子将宠物狗带到餐桌上吃饭，还给狗喂食。"
+          },
+          "region": {
+            "sourceUrl": "https://www.dzwww.com/news/yw/202606/t20260617_17848600.htm",
+            "quote": "近日，网友发视频称，在辽宁沈阳铁西区的一家老四季门店内，一男子将宠物狗带到餐桌上吃饭，还给狗喂食。"
+          },
+          "mall": {
+            "pending": true
+          },
+          "location": {
+            "sourceUrl": "https://www.dzwww.com/news/yw/202606/t20260617_17848600.htm",
+            "quote": "在辽宁沈阳铁西区的一家老四季门店内，一男子将宠物狗带到餐桌上吃饭，还给狗喂食。"
+          }
+        },
+        "summary": {
+          "sourceUrl": "https://www.dzwww.com/news/yw/202606/t20260617_17848600.htm",
+          "quote": "近日，网友发视频称，在辽宁沈阳铁西区的一家老四季门店内，一男子将宠物狗带到餐桌上吃饭，还给狗喂食……市监部门已依法对该企业进行处罚，并责令涉事商家开展全面消杀。"
+        },
+        "images": [
+          {
+            "sourceUrl": "https://m.gmw.cn/2026-06/18/content_1304500626.htm",
+            "quote": "沈阳一餐厅宠物犬进店上桌就餐现场配图（光明网报道正文图片）。"
+          }
+        ],
+        "timeline": [
+          {
+            "sourceUrl": "https://www.dzwww.com/news/yw/202606/t20260617_17848600.htm",
+            "quote": "近日，网友发视频称，在辽宁沈阳铁西区的一家老四季门店内，一男子将宠物狗带到餐桌上吃饭，还给狗喂食，网友认为存在卫生隐患。"
+          },
+          {
+            "sourceUrl": "https://www.dzwww.com/news/yw/202606/t20260617_17848600.htm",
+            "quote": "6月16日深夜，老四季官方微信公众号发文回应，已于事发当日停业整改……聘请专业消杀公司进行全面消杀清洁。"
+          },
+          {
+            "sourceUrl": "https://www.dzwww.com/news/yw/202606/t20260617_17848600.htm",
+            "quote": "6月17日，极目新闻从辖区市场监管所获悉，市监部门已依法对该企业进行处罚，并责令涉事商家开展全面消杀。"
+          }
+        ],
+        "followUp": {
+          "restaurantResponse": {
+            "sourceUrl": "https://www.dzwww.com/news/yw/202606/t20260617_17848600.htm",
+            "quote": "该事件因工作人员疏忽造成，存在管理失职问题……聘请专业消杀公司进行全面消杀清洁，并于当日停业整改。"
+          },
+          "penalty": {
+            "sourceUrl": "https://www.dzwww.com/news/yw/202606/t20260617_17848600.htm",
+            "quote": "市监部门已依法对该企业进行处罚，并责令涉事商家开展全面消杀。"
+          },
+          "ownerHandling": {
+            "pending": true
+          }
+        }
+      },
+      "channel": "news"
+    },
+    {
+      "id": "obs-2026-005",
+      "title": "西安一餐厅宠物犬上桌舔食餐盘，涉事门店停业消杀",
+      "date": "2026-05-21",
+      "sourceType": "新闻报道",
+      "source": "中华网（转载雁塔区市监局通报）",
+      "sourceUrl": "https://news.china.com/socialgd/10000169/20260522/49508805.html",
+      "officialSource": {
+        "authority": "reprint_bulletin",
+        "basis": "中华网报道正文转载「西安市雁塔区市场监督管理局」发布的情况通报，原文载明「5月21日，西安市雁塔区市场监督管理局发布情况通报」，非中华网自行采编。",
+        "authorityBody": "西安市雁塔区市场监督管理局"
+      },
+      "status": "tracking",
+      "statusLabel": "持续追踪中",
+      "summary": "据中华网报道，2026年5月21日西安市雁塔区市场监督管理局通报：西安大都荟太食兽茶餐厅有宠物狗上桌吃盘内食物，经核实情况属实。经查该宠物狗所用餐具及食物为店内宠物专用，与顾客餐具无交叉使用。涉事门店当日停止营业并由专业公司全面消杀、更换顾客餐具，并组织员工开展食品安全法规培训。是否行政处罚未见公开披露。",
+      "timeline": [
+        {
+          "date": "2026-05-21",
+          "title": "宠物犬上桌舔食餐盘引发关注",
+          "detail": "据中华网报道，西安大都荟太食兽茶餐厅有宠物狗上桌吃盘内食物；雁塔区市场监管局执法人员前往现场核实，确认报道属实。"
+        },
+        {
+          "date": "2026-05-21",
+          "title": "通报属实，门店停业消杀并更换餐具",
+          "detail": "通报称该店于21日14时停止营业，由专业公司进行全面消杀，同时更换顾客使用的餐具；执法人员将组织店面工作人员开展食品安全法规培训并做好跟踪检查。"
+        }
+      ],
+      "followUp": {
+        "restaurantResponse": "该店已停止营业，并由专业公司进行全面消杀，同时更换了顾客使用的餐具。",
+        "penalty": "待公开信息确认",
+        "ownerHandling": "执法人员组织该店面所有工作人员进行《中华人民共和国食品安全法》《餐饮服务食品安全操作规范》等法规的重点培训和宣传。"
+      },
+      "images": [
+        {
+          "url": "#illustration",
+          "alt": "餐饮场所与宠物主题示意图",
+          "caption": "示意图（非事件现场照片）"
+        }
+      ],
+      "sources": [
+        {
+          "name": "中华网",
+          "url": "https://news.china.com/socialgd/10000169/20260522/49508805.html"
+        },
+        {
+          "name": "海报新闻（极目新闻）",
+          "url": "https://w.dzwww.com/p/p7vxLfcG1.html"
+        }
+      ],
+      "subject": {
+        "restaurant": "太食兽茶餐厅（大都荟店）",
+        "region": "陕西西安",
+        "mall": "大都荟",
+        "location": "雁塔区"
+      },
+      "evidence": {
+        "status": "verified",
+        "subject": {
+          "restaurant": {
+            "sourceUrl": "https://news.china.com/socialgd/10000169/20260522/49508805.html",
+            "quote": "当天媒体报道称，西安大都荟太食兽茶餐厅有宠物狗上桌吃盘内食物。"
+          },
+          "region": {
+            "sourceUrl": "https://news.china.com/socialgd/10000169/20260522/49508805.html",
+            "quote": "5月21日，西安市雁塔区市场监督管理局发布情况通报。"
+          },
+          "mall": {
+            "sourceUrl": "https://news.china.com/socialgd/10000169/20260522/49508805.html",
+            "quote": "西安大都荟太食兽茶餐厅有宠物狗上桌吃盘内食物。"
+          },
+          "location": {
+            "sourceUrl": "https://news.china.com/socialgd/10000169/20260522/49508805.html",
+            "quote": "5月21日，西安市雁塔区市场监督管理局发布情况通报。"
+          }
+        },
+        "summary": {
+          "sourceUrl": "https://news.china.com/socialgd/10000169/20260522/49508805.html",
+          "quote": "5月21日，西安市雁塔区市场监督管理局发布情况通报。当天媒体报道称，西安大都荟太食兽茶餐厅有宠物狗上桌吃盘内食物。执法人员随即前往现场核实，确认报道属实。"
+        },
+        "images": [
+          {
+            "pending": true
+          }
+        ],
+        "timeline": [
+          {
+            "sourceUrl": "https://news.china.com/socialgd/10000169/20260522/49508805.html",
+            "quote": "西安大都荟太食兽茶餐厅有宠物狗上桌吃盘内食物。执法人员随即前往现场核实，确认报道属实。"
+          },
+          {
+            "sourceUrl": "https://news.china.com/socialgd/10000169/20260522/49508805.html",
+            "quote": "21日14时，该店已停止营业，并由专业公司进行全面消杀，同时更换了顾客使用的餐具。"
+          }
+        ],
+        "followUp": {
+          "restaurantResponse": {
+            "sourceUrl": "https://news.china.com/socialgd/10000169/20260522/49508805.html",
+            "quote": "21日14时，该店已停止营业，并由专业公司进行全面消杀，同时更换了顾客使用的餐具。"
+          },
+          "penalty": {
+            "pending": true
+          },
+          "ownerHandling": {
+            "sourceUrl": "https://news.china.com/socialgd/10000169/20260522/49508805.html",
+            "quote": "执法人员还将组织该店面所有工作人员进行《中华人民共和国食品安全法》、《餐饮服务食品安全操作规范》等法规的重点培训和宣传，并做好跟踪检查。"
+          }
+        }
+      },
+      "channel": "news"
+    }
+  ]
+}
